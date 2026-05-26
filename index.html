@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CRIA Frames — Produtora Audiovisual com IA</title>
+    <meta name="description" content="Produtora audiovisual especializada em Inteligência Artificial. Criamos imagens, pôsteres, comerciais, curtas e longas com qualidade cinematográfica." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@300;400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="icon" type="image/jpeg" href="assets/logo.jpeg" />
+</head>
+<body>
+
+<!-- =============== INTRO ANIMATION =============== -->
+<div id="intro" class="intro">
+    <div class="intro-letterbox intro-letterbox-top"></div>
+    <div class="intro-letterbox intro-letterbox-bottom"></div>
+
+    <div class="intro-stage">
+        <div class="projection-frame">
+            <div class="projection-glow"></div>
+            <img class="logo-reveal" src="assets/logo.jpeg" alt="CRIA Frames" />
+            <div class="beam-flash"></div>
+            <div class="dust"></div>
+        </div>
+        <div class="intro-caption">
+            <span class="caption-line caption-l1">A LUZ NUNCA SE APAGA</span>
+            <span class="caption-line caption-l2">— CRIA FRAMES —</span>
+        </div>
+    </div>
+
+    <button id="skipIntro" class="skip-intro" aria-label="Pular intro">PULAR ›</button>
+</div>
+
+<!-- =============== NAV =============== -->
+<header class="site-header" id="siteHeader">
+    <a href="#home" class="brand" data-tab="home">
+        <img src="assets/logo.jpeg" alt="CRIA Frames" />
+        <span class="brand-text">CRIA<sup>®</sup>FRAMES</span>
+    </a>
+    <nav class="nav">
+        <button class="nav-link active" data-tab="home">Início</button>
+        <button class="nav-link" data-tab="about">Sobre</button>
+        <button class="nav-link" data-tab="capabilities">Capacidades</button>
+        <button class="nav-link" data-tab="portfolio">Portfólio</button>
+        <button class="nav-link" data-tab="contact">Propostas</button>
+        <button class="nav-link nav-admin" data-tab="admin" title="Acesso restrito">●</button>
+    </nav>
+    <button class="nav-toggle" id="navToggle" aria-label="Menu">
+        <span></span><span></span><span></span>
+    </button>
+</header>
+
+<!-- =============== MAIN =============== -->
+<main class="site-main">
+
+    <!-- ========== HOME ========== -->
+    <section class="tab tab-home active" data-tab="home">
+        <div class="grain"></div>
+        <div class="scanlines"></div>
+
+        <div class="hero">
+            <div class="hero-eyebrow">
+                <span class="dot"></span> PRODUTORA AUDIOVISUAL · GOIÂNIA · BRASIL
+            </div>
+            <h1 class="hero-title">
+                <span class="line">CINEMA</span>
+                <span class="line accent">FEITO DE</span>
+                <span class="line">INTELIGÊNCIA</span>
+            </h1>
+            <p class="hero-sub">
+                Somos a <strong>CRIA Frames</strong> — produtora audiovisual brasileira especializada em <em>Inteligência Artificial generativa</em>. Transformamos ideias em imagens, filmes e narrativas com qualidade cinematográfica, em uma fração do tempo e do custo.
+            </p>
+            <div class="hero-actions">
+                <button class="btn btn-primary" data-tab="portfolio">Ver Portfólio</button>
+                <button class="btn btn-ghost" data-tab="contact">Enviar Proposta</button>
+            </div>
+
+            <div class="hero-metrics">
+                <div class="metric">
+                    <span class="metric-num">7</span>
+                    <span class="metric-label">dias úteis<br />por projeto</span>
+                </div>
+                <div class="metric">
+                    <span class="metric-num">100<small>%</small></span>
+                    <span class="metric-label">realismo<br />cinematográfico</span>
+                </div>
+                <div class="metric">
+                    <span class="metric-num">∞</span>
+                    <span class="metric-label">possibilidades<br />criativas</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="marquee">
+            <div class="marquee-track">
+                <span>COMERCIAIS</span><span>·</span>
+                <span>CURTAS</span><span>·</span>
+                <span>FOTOGRAFIA HIPER-REAL</span><span>·</span>
+                <span>PÔSTERES</span><span>·</span>
+                <span>FILMES PUBLICITÁRIOS</span><span>·</span>
+                <span>LONGA-METRAGENS</span><span>·</span>
+                <span>VIDEOCLIPES</span><span>·</span>
+                <span>BRANDED CONTENT</span><span>·</span>
+                <span>COMERCIAIS</span><span>·</span>
+                <span>CURTAS</span><span>·</span>
+                <span>FOTOGRAFIA HIPER-REAL</span><span>·</span>
+                <span>PÔSTERES</span><span>·</span>
+                <span>FILMES PUBLICITÁRIOS</span><span>·</span>
+                <span>LONGA-METRAGENS</span><span>·</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== ABOUT ========== -->
+    <section class="tab tab-about" data-tab="about">
+        <div class="container">
+            <div class="section-head">
+                <span class="section-tag">02 · NOSSA HISTÓRIA</span>
+                <h2 class="section-title">A ideia esperou o seu tempo.</h2>
+            </div>
+
+            <div class="about-grid">
+                <div class="about-text">
+                    <p class="lead">
+                        A <strong>CRIA</strong> nasceu em <span class="hl">2023</span>, quando a inteligência artificial começava a sussurrar promessas de um novo cinema. Vimos antes — mas a tecnologia ainda não estava madura. A qualidade que sonhávamos entregar ao mercado ainda não existia.
+                    </p>
+                    <p>
+                        Esperamos. Estudamos. Acompanhamos cada salto, cada modelo, cada nova ferramenta. E <span class="hl">hoje</span>, em 2026, a tecnologia finalmente alcançou nossa ambição.
+                    </p>
+                    <p>
+                        Existem hoje mais ferramentas do que o suficiente para criarmos algo <em>verdadeiramente lindo</em> e <em>cinematográfico</em> para o seu negócio. Não falamos mais de promessa — falamos de execução. A luz, enfim, se acendeu.
+                    </p>
+
+                    <div class="signature">
+                        <span class="sig-line">— Goiânia · 2026 —</span>
+                    </div>
+                </div>
+
+                <div class="timeline">
+                    <div class="tl-item">
+                        <div class="tl-year">2023</div>
+                        <div class="tl-text">
+                            <strong>A faísca.</strong><br />
+                            A ideia da CRIA é concebida. Mas as ferramentas ainda não entregam a qualidade cinematográfica exigida.
+                        </div>
+                    </div>
+                    <div class="tl-item">
+                        <div class="tl-year">2024</div>
+                        <div class="tl-text">
+                            <strong>O estudo.</strong><br />
+                            Acompanhamos cada modelo, cada release. Construímos repertório técnico e estético.
+                        </div>
+                    </div>
+                    <div class="tl-item">
+                        <div class="tl-year">2025</div>
+                        <div class="tl-text">
+                            <strong>O ponto de virada.</strong><br />
+                            Modelos generativos atingem fidelidade fotográfica e coerência temporal real.
+                        </div>
+                    </div>
+                    <div class="tl-item active">
+                        <div class="tl-year">2026</div>
+                        <div class="tl-text">
+                            <strong>A luz se acende.</strong><br />
+                            A CRIA Frames se torna realidade. Cinema feito de inteligência, entregue em dias.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== CAPABILITIES ========== -->
+    <section class="tab tab-capabilities" data-tab="capabilities">
+        <div class="container">
+            <div class="section-head">
+                <span class="section-tag">03 · DO QUE SOMOS CAPAZES</span>
+                <h2 class="section-title">Tudo que a câmera pode — e o que ela <em>não</em> pode.</h2>
+                <p class="section-sub">
+                    Da fotografia mais íntima ao épico impossível. Da peça única ao longa completo. O nosso limite é a imaginação do roteiro.
+                </p>
+            </div>
+
+            <div class="cap-grid">
+                <article class="cap-card">
+                    <div class="cap-icon">◐</div>
+                    <h3>Imagens hiper-realistas</h3>
+                    <p>Conceitos visuais, key visuals e composições impossíveis de fotografar — com fidelidade indistinguível do real.</p>
+                </article>
+
+                <article class="cap-card">
+                    <div class="cap-icon">▣</div>
+                    <h3>Pôsteres e Key Art</h3>
+                    <p>Cartazes de cinema, capas de campanha e identidades visuais com direção de arte de alto nível.</p>
+                </article>
+
+                <article class="cap-card">
+                    <div class="cap-icon">◉</div>
+                    <h3>Fotografia 100% realista</h3>
+                    <p>Ensaios, produtos, locações e pessoas que nunca existiram — com qualidade de equipamento profissional.</p>
+                </article>
+
+                <article class="cap-card">
+                    <div class="cap-icon">▶</div>
+                    <h3>Comerciais & VTs</h3>
+                    <p>Filmes publicitários para marcas que querem se destacar com narrativa, ritmo e identidade cinematográfica.</p>
+                </article>
+
+                <article class="cap-card">
+                    <div class="cap-icon">◈</div>
+                    <h3>Filmes publicitários</h3>
+                    <p>Branded films, conteúdo institucional e campanhas com produção de altíssimo padrão visual.</p>
+                </article>
+
+                <article class="cap-card cap-featured">
+                    <div class="cap-icon">✦</div>
+                    <h3>Curtas & Longa-metragens</h3>
+                    <p>Sim — fazemos cinema. Roteiros originais ou adaptações, em curta ou longa-metragem, com estética autoral.</p>
+                </article>
+            </div>
+
+            <div class="cap-cta">
+                <p>Tem uma ideia que parecia impossível?</p>
+                <button class="btn btn-primary" data-tab="contact">Conte para nós</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== PORTFOLIO ========== -->
+    <section class="tab tab-portfolio" data-tab="portfolio">
+        <div class="container">
+            <div class="section-head">
+                <span class="section-tag">04 · PORTFÓLIO</span>
+                <h2 class="section-title">Frames que contam histórias.</h2>
+                <p class="section-sub">Uma seleção dos nossos trabalhos. Cada filme, um experimento; cada experimento, uma descoberta.</p>
+            </div>
+
+            <div id="portfolioGrid" class="portfolio-grid">
+                <!-- Filled by JS -->
+            </div>
+
+            <div id="portfolioEmpty" class="portfolio-empty">
+                <div class="empty-frame">
+                    <div class="empty-icon">▣</div>
+                    <p>Nosso showreel está sendo finalizado.<br />Em breve, os primeiros frames.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== CONTACT / PROPOSAL ========== -->
+    <section class="tab tab-contact" data-tab="contact">
+        <div class="container container-narrow">
+            <div class="section-head">
+                <span class="section-tag">05 · ENVIE SUA PROPOSTA</span>
+                <h2 class="section-title">Clientes, parceiros e ideias bem-vindos.</h2>
+                <p class="section-sub">
+                    Conte sobre o seu projeto. Lemos cada mensagem com atenção e respondemos em até 48 horas úteis.
+                </p>
+            </div>
+
+            <form id="proposalForm" class="proposal-form">
+                <div class="form-row">
+                    <label class="field">
+                        <span class="label">Nome completo *</span>
+                        <input type="text" name="name" required autocomplete="name" />
+                    </label>
+                    <label class="field">
+                        <span class="label">Empresa / Marca</span>
+                        <input type="text" name="company" autocomplete="organization" />
+                    </label>
+                </div>
+                <div class="form-row">
+                    <label class="field">
+                        <span class="label">E-mail *</span>
+                        <input type="email" name="email" required autocomplete="email" />
+                    </label>
+                    <label class="field">
+                        <span class="label">Telefone / WhatsApp</span>
+                        <input type="tel" name="phone" autocomplete="tel" placeholder="(62) 9 0000-0000" />
+                    </label>
+                </div>
+                <label class="field">
+                    <span class="label">Tipo de projeto *</span>
+                    <select name="type" required>
+                        <option value="">Selecione...</option>
+                        <option>Comercial / VT</option>
+                        <option>Filme publicitário</option>
+                        <option>Fotografia / Imagem</option>
+                        <option>Pôster / Key Art</option>
+                        <option>Curta-metragem</option>
+                        <option>Longa-metragem</option>
+                        <option>Parceria / Agência</option>
+                        <option>Outro</option>
+                    </select>
+                </label>
+                <label class="field">
+                    <span class="label">Descreva sua ideia *</span>
+                    <textarea name="message" rows="6" required placeholder="Conte sobre o projeto, prazo desejado, referências..."></textarea>
+                </label>
+
+                <div class="form-actions">
+                    <button type="submit" class="btn btn-primary btn-lg">Enviar proposta</button>
+                    <span class="form-note">Suas informações ficam protegidas e são lidas apenas pela equipe CRIA.</span>
+                </div>
+
+                <div id="formSuccess" class="form-success" hidden>
+                    <div class="success-icon">✓</div>
+                    <h3>Recebemos sua proposta.</h3>
+                    <p>Nossa equipe entrará em contato em breve. Obrigado por confiar na CRIA.</p>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <!-- ========== ADMIN ========== -->
+    <section class="tab tab-admin" data-tab="admin">
+        <div class="container">
+            <div id="adminLogin" class="admin-login">
+                <div class="lock-icon">⌬</div>
+                <h2>Acesso Restrito</h2>
+                <p>Esta área é exclusiva para administradores da CRIA Frames.</p>
+                <form id="adminLoginForm" class="admin-login-form">
+                    <input type="password" id="adminPass" placeholder="Senha de administrador" autocomplete="current-password" />
+                    <button type="submit" class="btn btn-primary">Entrar</button>
+                </form>
+                <div id="adminError" class="admin-error" hidden>Senha incorreta.</div>
+                <div class="admin-hint">dica para demo: <code>cria2026</code></div>
+            </div>
+
+            <div id="adminPanel" class="admin-panel" hidden>
+                <div class="section-head">
+                    <span class="section-tag">▣ PAINEL ADMINISTRATIVO</span>
+                    <h2 class="section-title">Caixa de Mensagens</h2>
+                    <p class="section-sub">Propostas e contatos recebidos pelo site.</p>
+                </div>
+
+                <div class="admin-tabs">
+                    <button class="admin-tab active" data-admintab="inbox">Caixa de Entrada <span id="inboxCount" class="badge">0</span></button>
+                    <button class="admin-tab" data-admintab="upload">Adicionar Vídeo ao Portfólio</button>
+                    <button class="admin-tab logout" id="adminLogout">Sair</button>
+                </div>
+
+                <div class="admin-section admin-inbox active" data-adminsection="inbox">
+                    <div id="proposalsList" class="proposals-list"></div>
+                    <div id="proposalsEmpty" class="proposals-empty">
+                        <p>Sem propostas no momento. Quando alguém enviar pelo formulário, aparecerá aqui.</p>
+                    </div>
+                </div>
+
+                <div class="admin-section admin-upload" data-adminsection="upload">
+                    <form id="videoUploadForm" class="upload-form">
+                        <label class="field">
+                            <span class="label">Título do vídeo *</span>
+                            <input type="text" name="title" required />
+                        </label>
+                        <label class="field">
+                            <span class="label">Cliente / Categoria</span>
+                            <input type="text" name="category" placeholder="Ex: Comercial · 2026" />
+                        </label>
+                        <label class="field">
+                            <span class="label">URL do vídeo (YouTube, Vimeo ou MP4) *</span>
+                            <input type="url" name="url" required placeholder="https://..." />
+                        </label>
+                        <label class="field">
+                            <span class="label">URL da thumbnail (opcional)</span>
+                            <input type="url" name="thumb" placeholder="https://..." />
+                        </label>
+                        <label class="field">
+                            <span class="label">Descrição</span>
+                            <textarea name="description" rows="3"></textarea>
+                        </label>
+                        <div class="form-actions">
+                            <button type="submit" class="btn btn-primary">Publicar no Portfólio</button>
+                        </div>
+                    </form>
+
+                    <div class="admin-portfolio-list">
+                        <h4>Vídeos publicados</h4>
+                        <div id="adminPortfolioList"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+</main>
+
+<!-- =============== VIDEO MODAL =============== -->
+<div id="videoModal" class="modal" hidden>
+    <button class="modal-close" id="modalClose">×</button>
+    <div class="modal-content">
+        <div id="modalPlayer" class="modal-player"></div>
+        <div class="modal-info">
+            <h3 id="modalTitle"></h3>
+            <p id="modalCategory"></p>
+            <p id="modalDesc"></p>
+        </div>
+    </div>
+</div>
+
+<!-- =============== PROPOSAL DETAIL MODAL =============== -->
+<div id="proposalModal" class="modal" hidden>
+    <button class="modal-close" id="proposalModalClose">×</button>
+    <div class="modal-content modal-proposal">
+        <div id="proposalDetail"></div>
+    </div>
+</div>
+
+<!-- =============== FOOTER =============== -->
+<footer class="site-footer">
+    <div class="container footer-grid">
+        <div>
+            <div class="footer-brand">
+                <img src="assets/logo.jpeg" alt="CRIA Frames" />
+            </div>
+            <p class="footer-tag">Cinema feito de inteligência.<br />Goiânia · Brasil · 2026</p>
+        </div>
+        <div class="footer-cols">
+            <div>
+                <h5>Navegação</h5>
+                <ul>
+                    <li><button data-tab="home">Início</button></li>
+                    <li><button data-tab="about">Sobre</button></li>
+                    <li><button data-tab="capabilities">Capacidades</button></li>
+                    <li><button data-tab="portfolio">Portfólio</button></li>
+                </ul>
+            </div>
+            <div>
+                <h5>Contato</h5>
+                <ul>
+                    <li><button data-tab="contact">Enviar proposta</button></li>
+                    <li><a href="mailto:contato@criaframes.com">contato@criaframes.com</a></li>
+                    <li><a href="https://instagram.com/cria.frames" target="_blank" rel="noopener">@cria.frames</a></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+    <div class="container footer-bottom">
+        <span>© 2026 CRIA Frames · Criação Revolucionária com Inteligência Artificial</span>
+        <span class="footer-rec">REC ●</span>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
